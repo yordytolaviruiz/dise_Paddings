@@ -1,0 +1,655 @@
+/* =====================================
+   RESET Y TIPOGRAFÍA FUTURISTA
+   ===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700&family=Exo+2:wght@300;400;500;600&display=swap');
+
+body {
+    font-family: 'Exo 2', sans-serif;
+    background: #0a0e17;
+    color: #e0f7ff;
+    line-height: 1.6;
+    padding: 2rem 0;
+    background-image: 
+        radial-gradient(circle at 10% 20%, rgba(0, 40, 83, 0.3) 0%, transparent 20%),
+        radial-gradient(circle at 90% 80%, rgba(0, 119, 182, 0.2) 0%, transparent 20%);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+h1, h2, h3, h4 {
+    font-family: 'Orbitron', monospace;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+h1 {
+    text-align: center;
+    color: #00f3ff;
+    margin-bottom: 0.5rem;
+    font-size: 2.5rem;
+    text-shadow: 0 0 10px rgba(0, 243, 255, 0.3);
+    background: linear-gradient(90deg, #00f3ff, #0066ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.subtitle {
+    text-align: center;
+    color: #88d3ff;
+    margin-bottom: 3rem;
+    font-size: 1.1rem;
+    font-weight: 300;
+    letter-spacing: 0.3px;
+}
+
+/* =====================================
+   SECCIONES DEMO - FUTURISTA
+   ===================================== */
+
+.demo-section {
+    background: rgba(16, 24, 39, 0.8);
+    padding: 2rem;
+    margin-bottom: 2rem;
+    border-radius: 16px;
+    border: 1px solid rgba(0, 243, 255, 0.1);
+    box-shadow: 
+        0 4px 20px rgba(0, 0, 0, 0.4),
+        0 0 0 1px rgba(0, 102, 255, 0.05),
+        inset 0 1px 0 rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    position: relative;
+    overflow: hidden;
+}
+
+.demo-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #00f3ff, #0066ff, transparent);
+}
+
+.demo-section h2 {
+    color: #00f3ff;
+    margin-bottom: 1.5rem;
+    font-size: 1.75rem;
+    text-shadow: 0 0 8px rgba(0, 243, 255, 0.2);
+}
+
+.demo-section h3 {
+    color: #88d3ff;
+    margin: 1.5rem 0 1rem 0;
+    font-size: 1.25rem;
+    font-weight: 500;
+}
+
+.info {
+    background: rgba(0, 102, 255, 0.1);
+    padding: 1rem;
+    border-left: 4px solid #0066ff;
+    margin-bottom: 1.5rem;
+    border-radius: 8px;
+    color: #88d3ff;
+    border: 1px solid rgba(0, 102, 255, 0.2);
+}
+
+.info strong {
+    color: #00f3ff;
+}
+
+/* =====================================
+   GRIDS
+   ===================================== */
+
+.examples-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.comparison-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+/* =====================================
+   BOX DEMOS - PADDING UNIFORME (FUTURISTA)
+   ===================================== */
+
+.box {
+    background: rgba(30, 41, 59, 0.7);
+    border: 1px solid rgba(0, 243, 255, 0.2);
+    border-radius: 12px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.box:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(0, 243, 255, 0.1);
+}
+
+.content {
+    border-radius: 8px;
+    text-align: center;
+    font-weight: 500;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.content p {
+    margin: 0.25rem 0;
+}
+
+/* ⭐ PADDING UNIFORME - Diferentes valores */
+.padding-none {
+    padding: 0;
+    background: linear-gradient(135deg, #ff2e63, #c2185b);
+    box-shadow: 0 0 15px rgba(255, 46, 99, 0.3);
+}
+
+.padding-small {
+    padding: 10px;
+    background: linear-gradient(135deg, #00c9ff, #0066ff);
+    box-shadow: 0 0 15px rgba(0, 102, 255, 0.3);
+}
+
+.padding-medium {
+    padding: 20px;
+    background: linear-gradient(135deg, #00ff87, #00c853);
+    box-shadow: 0 0 15px rgba(0, 200, 83, 0.3);
+}
+
+.padding-large {
+    padding: 40px;
+    background: linear-gradient(135deg, #9d50bb, #6a11cb);
+    box-shadow: 0 0 15px rgba(157, 80, 187, 0.3);
+}
+
+/* ⭐ PADDING ASIMÉTRICO */
+.padding-vertical {
+    padding: 30px 10px;
+    background: linear-gradient(135deg, #ff7e00, #ff3d00);
+    box-shadow: 0 0 15px rgba(255, 125, 0, 0.3);
+}
+
+.padding-horizontal {
+    padding: 10px 40px;
+    background: linear-gradient(135deg, #00ffcc, #00b8d4);
+    box-shadow: 0 0 15px rgba(0, 184, 212, 0.3);
+}
+
+.padding-custom {
+    padding: 10px 20px 30px 40px;
+    background: linear-gradient(135deg, #8a2be2, #4b0082);
+    box-shadow: 0 0 15px rgba(138, 43, 226, 0.3);
+}
+
+/* =====================================
+   CASOS PRÁCTICOS - BOTONES FUTURISTAS
+   ===================================== */
+
+.buttons-demo {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-bottom: 2rem;
+}
+
+.btn {
+    background: linear-gradient(135deg, #0066ff, #00c9ff);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: 'Orbitron', monospace;
+    font-size: 0.95rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    letter-spacing: 0.5px;
+    border: 1px solid rgba(0, 201, 255, 0.3);
+    position: relative;
+    overflow: hidden;
+}
+
+.btn::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    transition: left 0.5s ease;
+}
+
+.btn:hover::before {
+    left: 100%;
+}
+
+.btn:hover {
+    background: linear-gradient(135deg, #0052cc, #0099cc);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 102, 255, 0.4);
+}
+
+.btn-small {
+    padding: 8px 16px;
+}
+
+.btn-medium {
+    padding: 12px 24px;
+}
+
+.btn-large {
+    padding: 16px 32px;
+}
+
+/* =====================================
+   CASOS PRÁCTICOS - INPUTS FUTURISTAS
+   ===================================== */
+
+.inputs-demo {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.input {
+    background: rgba(30, 41, 59, 0.7);
+    border: 1px solid rgba(0, 243, 255, 0.3);
+    border-radius: 8px;
+    font-size: 1rem;
+    color: #e0f7ff;
+    width: 100%;
+    max-width: 400px;
+    font-family: 'Exo 2', sans-serif;
+    transition: all 0.3s ease;
+}
+
+.input::placeholder {
+    color: #88d3ff;
+    opacity: 0.7;
+}
+
+.input:focus {
+    outline: none;
+    border-color: #00f3ff;
+    box-shadow: 0 0 0 2px rgba(0, 243, 255, 0.2);
+    background: rgba(30, 41, 59, 0.9);
+}
+
+.input-small {
+    padding: 8px 12px;
+}
+
+.input-medium {
+    padding: 12px 16px;
+}
+
+.input-large {
+    padding: 16px 20px;
+}
+
+/* =====================================
+   CASOS PRÁCTICOS - CARDS FUTURISTAS
+   ===================================== */
+
+.cards-demo {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.card {
+    background: rgba(16, 24, 39, 0.9);
+    border: 1px solid rgba(0, 243, 255, 0.2);
+    border-radius: 12px;
+    box-shadow: 
+        0 4px 12px rgba(0, 0, 0, 0.3),
+        inset 0 1px 0 rgba(255, 255, 255, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, #00f3ff, #0066ff);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 102, 255, 0.2);
+}
+
+.card h4 {
+    color: #00f3ff;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+}
+
+.card p {
+    color: #88d3ff;
+    font-size: 0.9rem;
+    font-weight: 300;
+}
+
+.card-compact {
+    padding: 10px;
+}
+
+.card-comfortable {
+    padding: 20px;
+}
+
+.card-spacious {
+    padding: 40px;
+}
+
+/* =====================================
+   PADDING Y BACKGROUNDS FUTURISTAS
+   ===================================== */
+
+.bg-demo {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-top: 1rem;
+}
+
+.bg-box {
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    border-radius: 16px;
+    min-height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgba(0, 243, 255, 0.2);
+    box-shadow: 
+        0 4px 15px rgba(0, 0, 0, 0.4),
+        inset 0 0 20px rgba(0, 243, 255, 0.05);
+    position: relative;
+    overflow: hidden;
+}
+
+.bg-box::after {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(0, 243, 255, 0.1) 0%, transparent 70%);
+    animation: pulse 8s infinite linear;
+}
+
+@keyframes pulse {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.bg-no-padding {
+    padding: 0;
+}
+
+.bg-with-padding {
+    padding: 30px;
+}
+
+.inner-content {
+    background: rgba(16, 24, 39, 0.9);
+    color: #e0f7ff;
+    padding: 1rem;
+    border-radius: 8px;
+    font-weight: 500;
+    z-index: 1;
+    border: 1px solid rgba(0, 243, 255, 0.2);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* =====================================
+   BOX-SIZING COMPARISON FUTURISTA
+   ===================================== */
+
+.comparison-box {
+    text-align: center;
+}
+
+.comparison-box h3 {
+    margin-bottom: 1rem;
+    color: #00ff87;
+}
+
+.sized-box {
+    width: 200px;
+    margin: 0 auto 1rem;
+    color: white;
+    text-align: center;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.sized-box p {
+    margin: 0.25rem 0;
+}
+
+.highlight {
+    font-weight: 700;
+    font-size: 1.1rem;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 0.5rem;
+    border-radius: 6px;
+    font-family: 'Orbitron', monospace;
+    letter-spacing: 0.5px;
+}
+
+/* ⭐ CONTENT-BOX */
+.content-box-demo {
+    box-sizing: content-box;
+    padding: 20px;
+    background: linear-gradient(135deg, #ff416c, #ff4b2b);
+}
+
+/* ⭐ BORDER-BOX */
+.border-box-demo {
+    box-sizing: border-box;
+    padding: 20px;
+    background: linear-gradient(135deg, #2193b0, #6dd5ed);
+}
+
+.explanation {
+    color: #88d3ff;
+    font-size: 0.95rem;
+    font-style: italic;
+    font-weight: 300;
+}
+
+/* =====================================
+   INLINE VS BLOCK FUTURISTA
+   ===================================== */
+
+.inline-padded {
+    padding: 10px 20px;
+    background: linear-gradient(135deg, #0066ff, #00c9ff);
+    color: white;
+    border-radius: 4px;
+    font-weight: 500;
+    border: 1px solid rgba(0, 201, 255, 0.3);
+}
+
+.inline-block-padded {
+    display: inline-block;
+    padding: 10px 20px;
+    background: linear-gradient(135deg, #00ff87, #00c853);
+    color: white;
+    border-radius: 4px;
+    font-weight: 500;
+    border: 1px solid rgba(0, 200, 83, 0.3);
+}
+
+.block-padded {
+    padding: 20px;
+    background: linear-gradient(135deg, #9d50bb, #6a11cb);
+    color: white;
+    margin: 1rem 0;
+    border-radius: 8px;
+    font-weight: 500;
+    border: 1px solid rgba(157, 80, 187, 0.3);
+}
+
+/* =====================================
+   CÓDIGO DE REFERENCIA FUTURISTA
+   ===================================== */
+
+.code-section {
+    background: rgba(16, 24, 39, 0.9);
+    color: #e0f7ff;
+    border: 1px solid rgba(0, 243, 255, 0.2);
+}
+
+.code-section h2 {
+    color: #00f3ff;
+}
+
+pre {
+    background: #0a0e17;
+    padding: 1.5rem;
+    border-radius: 10px;
+    overflow-x: auto;
+    font-family: 'Courier New', monospace;
+    line-height: 1.8;
+    border: 1px solid rgba(0, 243, 255, 0.2);
+    box-shadow: 
+        inset 0 0 20px rgba(0, 243, 255, 0.05),
+        0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+code {
+    color: #00ff87;
+    font-size: 0.95rem;
+}
+
+/* =====================================
+   RESPONSIVE FUTURISTA
+   ===================================== */
+
+@media (max-width: 768px) {
+    .container {
+        padding: 0 1rem;
+    }
+    
+    h1 {
+        font-size: 2rem;
+    }
+    
+    .demo-section {
+        padding: 1.5rem 1rem;
+    }
+    
+    .examples-grid,
+    .cards-demo {
+        grid-template-columns: 1fr;
+    }
+    
+    .buttons-demo {
+        flex-direction: column;
+    }
+    
+    .btn {
+        width: 100%;
+    }
+}
+
+/* =====================================
+   EFECTOS ESPECIALES FUTURISTAS
+   ===================================== */
+
+/* Efecto de brillo en títulos */
+.demo-section h2::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 3px;
+    background: linear-gradient(90deg, #00f3ff, #0066ff);
+    margin-top: 8px;
+    border-radius: 2px;
+}
+
+/* Efecto de grid sutil en el fondo */
+body::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: 
+        linear-gradient(rgba(0, 243, 255, 0.05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0, 243, 255, 0.05) 1px, transparent 1px);
+    background-size: 30px 30px;
+    z-index: -1;
+    opacity: 0.3;
+}
+
+/* Animación de partículas sutiles (opcional) */
+@keyframes float {
+    0%, 100% { transform: translateY(0) translateX(0); }
+    50% { transform: translateY(-10px) translateX(10px); }
+}
+
+/* =====================================
+   NOTAS EDUCATIVAS (ESTILO FUTURISTA)
+   ===================================== */
+
+/*
+🚀 CONCEPTOS CLAVE DEL PADDING - VERSIÓN FUTURISTA:
+
+1. El padding es el espacio INTERNO entre el contenido
+   y los bordes del elemento
+
+2. Con gradients y sombras, podemos crear efectos
+   visuales más inmersivos
+
+3. Usa box-sizing: border-box para un control preciso
+   de las dimensiones
+
+4. Los efectos de transición y transform suavizan
+   las interacciones del usuario
+
+5. Las tipografías 'Orbitron' y 'Exo 2' refuerzan
+   el aspecto futurista
+
+🎯 PALETA DE COLORES FUTURISTA:
+- Azul neón: #00f3ff
+- Azul eléctrico: #0066ff
+- Verde cibernético: #00ff87
+- Magenta digital: #ff2e63
+- Púrpura holográfico: #9d50bb
+- Naranja energía: #ff7e00
+- Fondo oscuro: #0a0e17
+- Texto principal: #e0f7ff
+- Texto secundario: #88d3ff
+*/
